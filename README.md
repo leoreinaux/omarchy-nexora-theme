@@ -1,5 +1,7 @@
 # Nexora
 
+[![Listed on Omarchy Theme Marketplace](https://themes.omarchy.org/badge-logo.svg)](https://themes.omarchy.org/themes/nexora)
+
 A dark Omarchy theme with an ink-blue background, cyan focus highlights and amber accents.
 
 ![Nexora desktop with the AI Core wallpaper and dock](preview.png)
