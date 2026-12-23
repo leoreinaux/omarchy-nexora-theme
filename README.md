@@ -19,3 +19,7 @@ omarchy theme install https://github.com/leoreinaux/omarchy-nexora-theme
 | ![Technical drawing](backgrounds/3-blueprint.jpg) | ![Toroidal reactor](backgrounds/4-energy-core.jpg) |
 
 All four wallpapers were generated with OpenAI image generation for Nexora and exported at 1920 × 1080. The preview is a real Omarchy desktop screenshot. Third-party icons and applications shown in the screenshot belong to their respective owners.
+
+## License
+
+The [MIT License](LICENSE) covers the theme configuration. The wallpapers are provided for use with the theme. Third-party trademarks, icons and other third-party material are excluded from this license.
